@@ -1,0 +1,9 @@
+# Cache and build outputs
+frontend/.next/
+backend/dist/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+node_modules
